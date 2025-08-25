@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header>
+    <div class="logo"><img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="logo">
+    Task Manager</div>
+    <nav>
+      <ul>
+        <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#" class="nav-link" data-section="todo">To-Do List</a></li>
+        <li><a href="#" class="nav-link" data-section="gallery">Image Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sections -->
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="section active">
+      <div class="home-content">
+        <div class="home-text">
+          <h1>Welcome to Task Manager</h1>
+          <p>Organize your tasks and manage an elegant image gallery - make your work space as you like  </p>
+        </div>
+        <div class="home-img">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" 
+               alt="Productivity workspace">
+        </div>
+      </div>
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="todo" class="section">
+      <img class="section-img" 
+           src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3DRrLlb3qa3zO7gU4ft2Jmv1993qIcpv72Q&s" 
+           alt="Todo Illustration"
+           onerror="this.style.display='none'">
+      <h2>My To-Do List</h2>
+      <div class="input-section">
+        <input type="text" id="taskInput" placeholder="Enter a new task">
+        <button id="addTaskBtn">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="section">
+      <img class="section-img" 
+           src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=400&q=60" 
+           alt="Gallery Illustration"
+           onerror="this.style.display='none'">
+      <h2>My Image Gallery</h2>
+      <div class="input-section">
+        <input type="url" id="imgInput" placeholder="Paste image URL">
+        <button id="addImgBtn">Add</button>
+      </div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
